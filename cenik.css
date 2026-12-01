@@ -815,3 +815,8 @@ body .z-blogu h2, body .z-blogu .zb-karta h3 { color: #F7F4EE; }
 body .z-blogu .zb-karta, body .z-blogu .zb-karta span, body .z-blogu .zb-karta p { color: #E9E3D8; }
 body .z-blogu .zb-karta img { border-color: #F7F4EE; }
 body .z-blogu .zb-vse { color: #F7F4EE; border-color: #F7F4EE; }
+
+/* 2026-12-01 (6): svatby studenější hnědá, produktové stejně jako portréty */
+.cs-svatby { background: #BDB0A6; }
+.cs-svatby .cs-recenze { background: #DED6CF; }
+.cs-znacky { background: #DDD3C4; }
