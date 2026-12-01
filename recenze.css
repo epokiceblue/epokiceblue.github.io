@@ -259,3 +259,34 @@
     .rv-hl { font-size: 23px; margin-bottom: 16px; }
     .rv .recenze-ovladani { position: static; justify-content: flex-start; padding: 0 26px 30px; }
 }
+
+/* ===== hlavní stránka v3: béžový pruh, bez nadpisu, text vlevo, fotka vpravo, citát Playfair ===== */
+.rv { padding: 0; background-color: #DDD3C4; }
+.rv-pas { background-color: #DDD3C4; color: #333; }
+.rv-foto { order: 2; }
+.rv-text { order: 1; justify-self: end; padding: 60px 70px 110px 40px; max-width: 560px; }
+.rv-hl {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 38px;
+    line-height: 1.2;
+    color: #222;
+    margin-bottom: 28px;
+}
+.rv-text blockquote { color: #444; opacity: 1; }
+.rv-kdo { text-transform: none; letter-spacing: 1px; font-size: 15px; color: #222; }
+.rv-kdo span { opacity: 1; color: #6c645e; }
+.rv-dve img + img { border-left-color: #DDD3C4; }
+.rv .recenze-ovladani { left: calc(50% - 630px); right: auto; color: #222; }
+.rv .recenze-sipka { border-color: #222; color: #222; }
+.rv .recenze-sipka:hover { background: #222; color: #DDD3C4; }
+@media (max-width: 1260px) {
+    .rv .recenze-ovladani { left: 40px; }
+    .rv-text { justify-self: stretch; max-width: none; }
+}
+@media (max-width: 768px) {
+    .rv-text { padding: 30px 26px 24px; }
+    .rv-hl { font-size: 28px; }
+    .rv .recenze-ovladani { left: auto; padding: 0 26px 40px; }
+}
