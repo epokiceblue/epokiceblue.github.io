@@ -218,10 +218,11 @@
   /* video u značek: hraje jen když je vidět */
   (function () {
     var v = document.querySelector('.cs-video');
-    if (!v || !('IntersectionObserver' in window)) return;
-    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!v) return;
+    if (!('IntersectionObserver' in window)) { v.setAttribute('controls', ''); return; }
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.setAttribute('controls', ''); return; }
     new IntersectionObserver(function (z) {
-      if (z[0].isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      if (z[0].isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () { v.setAttribute('controls', ''); }); }
       else v.pause();
     }, { threshold: 0.3 }).observe(v);
   })();
