@@ -32,6 +32,7 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="628">
     <link rel="stylesheet" href="style.css?v=24">
+    <link rel="stylesheet" href="recenze.css?v=1">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
@@ -361,6 +362,36 @@
     function mark() { var c = current(); dots.forEach(function (d, i) { d.classList.toggle('aktivni', i === c); }); }
     track.addEventListener('scroll', function () { window.requestAnimationFrame(mark); });
     mark();
+})();
+</script>
+<section class="recenze-sekce" aria-label="Recenze">
+    <h2 class="recenze-nadpis">co o focení říkají ostatní</h2>
+    <div class="recenze-track" id="recenzeTrack">
+        <div class="recenze"><div class="rc-fotky"><img class="rc-foto-a" src="./fotky_svadby/novomanzele-v-objeti-v-zahrade-hotel-maximus-brno.jpg" alt="Novomanželé v objetí v zahradě, svatba v hotelu Maximus Resort v Brně" loading="lazy" width="600" height="900"><img class="rc-foto-b" src="./fotky_svadby/dojati-novomanzele-pod-obradni-branou-hotel-maximus-brno.jpg" alt="Dojatí novomanželé pod obřadní bránou, Maximus Resort Brno" loading="lazy" width="600" height="900"></div><div class="rc-obsah"><p class="rc-hvezdy" aria-label="5 z 5 hvězdiček">★★★★★</p><blockquote class="rc-text">„Chtěli jsme fotky nenucené a to nám Sofi splnila. Byla na naší svatbě jako víla. Vůbec jsme o ní nevěděli, a přesto zachytila všechny momenty. Měli jsme přes 50 hostů a všichni jsme z fotek jedním slovem nadšeni.“</blockquote><p class="rc-kdo">Monika N.<span class="rc-typ">svatba</span></p></div></div>
+        <div class="recenze"><div class="rc-fotky"><img class="rc-foto-a" src="./fotky_produktove/promo-portret-zpevacky-s-kytarou.jpg" alt="Zpěvačka s kytarou, promo fotky pro hudbu" loading="lazy" width="600" height="900"><img class="rc-foto-b" src="./fotky_portrety/cernobily-zensky-portret-zasnena.jpg" alt="Černobílý portrét zpěvačky ve studiu" loading="lazy" width="600" height="900"></div><div class="rc-obsah"><p class="rc-hvezdy" aria-label="5 z 5 hvězdiček">★★★★★</p><blockquote class="rc-text">„Přiznám se, že jsem měla z focení trochu obavy, především sama ze sebe a z toho, jak budu na fotografiích vypadat. Všechny obavy ale byly naprosto zbytečné! Díky úžasnému přístupu a příjemné atmosféře jsem se cítila skvěle a výsledné fotografie předčily všechna má očekávání.“</blockquote><p class="rc-kdo">Nikola J.<span class="rc-typ">promo fotky pro hudbu</span></p></div></div>
+        <div class="recenze"><div class="rc-fotky"><img class="rc-foto-a" src="./fotky_svadby/novomanzele-pred-katedralou-petrov-brno.jpg" alt="Novomanželé před katedrálou na Petrově v Brně" loading="lazy" width="600" height="900"><img class="rc-foto-b" src="./fotky_svadby/usmevavi-novomanzele-cernobily-portret-petrov-brno.jpg" alt="Usměvaví novomanželé, černobílý portrét, Petrov Brno" loading="lazy" width="600" height="900"></div><div class="rc-obsah"><p class="rc-hvezdy" aria-label="5 z 5 hvězdiček">★★★★★</p><blockquote class="rc-text">„Ještě před svatbou jsme měli předsvatební focení, abychom měli představu co a jak. Nejvíc si vážíme přístupu k focení a žádného nucení a štelování do póz. Prostě dokázala zachytit, jací jsme a jaká byla atmoška naší svatby.“</blockquote><p class="rc-kdo">Lenka Š. H.<span class="rc-typ">svatba</span></p></div></div>
+        <div class="recenze"><div class="rc-fotky"><img class="rc-foto-a" src="./fotky_portrety/tehotenske-parove-foceni-ve-studiu-smich.jpg" alt="Smějící se budoucí rodiče, těhotenské focení ve studiu" loading="lazy" width="600" height="900"><img class="rc-foto-b" src="./fotky_portrety/cernobile-tehotenske-parove-foceni-na-gauci.jpg" alt="Budoucí rodiče na gauči, černobílé těhotenské focení" loading="lazy" width="600" height="900"></div><div class="rc-obsah"><p class="rc-hvezdy" aria-label="5 z 5 hvězdiček">★★★★★</p><blockquote class="rc-text">„Maximálně milá a příjemná fotografka. Dokáže navodit příjemnou atmosféru a pomůže se uvolnit tak, že i ten, kdo nestojí před objektivem rád, si to užije. Skvělý výsledek, moc děkujeme!“</blockquote><p class="rc-kdo">Jakub V.<span class="rc-typ">rodinné focení</span></p></div></div>
+        <div class="recenze"><div class="rc-fotky"><img class="rc-foto-a" src="./fotky_produktove/altervize-kapela-promofotky-2.jpg" alt="Kapela Altervize před prosklenou budovou, promo fotky" loading="lazy" width="600" height="900"><img class="rc-foto-b" src="./fotky_produktove/altervize-kapela-promofotky.jpg" alt="Kapela Altervize, promo fotky ve městě" loading="lazy" width="600" height="900"></div><div class="rc-obsah"><p class="rc-hvezdy" aria-label="5 z 5 hvězdiček">★★★★★</p><blockquote class="rc-text">„Pro nás jako začínající kapelu bez zkušeností před objektivem bylo profesionální focení velká neznámá. Naši nejistotu a nervozitu Sofie eliminovala svým úsměvem a odborným vedením. A výsledek? Galerie vysoce stylizovaných reprezentativních fotek.“</blockquote><p class="rc-kdo">kapela Altervize<span class="rc-typ">focení kapely</span></p></div></div>
+        <div class="recenze"><div class="rc-fotky rc-jedna-foto"><img class="rc-foto-a" src="./fotky_portrety/tajna-zadost-o-ruku-brno-fotografka.jpg" alt="Tajná žádost o ruku při párovém focení v Brně" loading="lazy" width="600" height="900"></div><div class="rc-obsah"><p class="rc-hvezdy" aria-label="5 z 5 hvězdiček">★★★★★</p><blockquote class="rc-text">„Měla jsem z toho strach, ale svým milým a lidským přístupem si mě hned získala. Má ty nejkrásnější fotky, jaké jsem zatím viděla, a není to jen tím, že na nich jsme my.“</blockquote><p class="rc-kdo">Kristýna K.<span class="rc-typ">párové focení</span></p></div></div>
+        <div class="recenze recenze-bez-foto"><p class="rc-hvezdy" aria-label="5 z 5 hvězdiček">★★★★★</p><blockquote class="rc-text">„Při focení jsme se s ní vždycky cítili perfektně, uvolněně, a jde to z těch fotek cítit. Na její fotky se koukáme denně a neskutečně si vážíme její práce a pečlivosti, která nám umožnila mít náš kouzelný den tak krásně zaznamenaný.“</blockquote><p class="rc-kdo">Anna S.<span class="rc-typ">svatba</span></p></div>
+    </div>
+    <div class="recenze-ovladani">
+        <button class="recenze-sipka" type="button" aria-label="Předchozí recenze" data-smer="-1"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <span class="recenze-pocet" id="recenzePocet">1 / 7</span>
+        <button class="recenze-sipka" type="button" aria-label="Další recenze" data-smer="1"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </div>
+    <a class="recenze-google" href="https://www.google.com/maps/search/Sofie+Zbo%C5%99ilov%C3%A1+fotografka" target="_blank" rel="noopener">přečti si další recenze na Googlu</a>
+</section>
+<script>
+/* recenze: posun šipkami i prstem, počítadlo 1 / 7 */
+(function () {
+    var track = document.getElementById('recenzeTrack'), pocet = document.getElementById('recenzePocet');
+    if (!track) return;
+    var slides = track.children;
+    function current() { var x = track.scrollLeft, best = 0; for (var i = 0; i < slides.length; i++) { if (Math.abs(slides[i].offsetLeft - track.offsetLeft - x) < Math.abs(slides[best].offsetLeft - track.offsetLeft - x)) best = i; } return best; }
+    function go(i) { i = (i + slides.length) % slides.length; track.scrollTo({ left: slides[i].offsetLeft - slides[0].offsetLeft, behavior: 'smooth' }); }
+    document.querySelectorAll('.recenze-sipka').forEach(function (b) { b.addEventListener('click', function () { go(current() + Number(b.dataset.smer)); }); });
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(function () { pocet.textContent = (current() + 1) + ' / ' + slides.length; }); });
 })();
 </script>
 <section class="parallax">

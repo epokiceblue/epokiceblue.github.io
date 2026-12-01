@@ -1,0 +1,194 @@
+/* ===== Recenze (2026-12): hlavní stránka (pás), portfolio (mezi fotkami), ceník (krátce pod cenou) ===== */
+
+/* jedna recenze: vlevo 2 fotky přes sebe (jako koláže), vpravo text */
+.recenze {
+    display: grid;
+    grid-template-columns: minmax(0, 400px) minmax(0, 480px);
+    justify-content: center;
+    align-items: center;
+    column-gap: 70px;
+    padding: 20px 40px;
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    text-align: left;
+}
+.rc-fotky {
+    position: relative;
+    padding: 0 0 70px 0;
+}
+.rc-fotky img {
+    display: block;
+    box-sizing: border-box;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+}
+.rc-foto-a { width: 72%; border: 2px solid #222; }
+.rc-foto-b {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 46%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+.rc-jedna-foto { padding-bottom: 0; }
+.rc-jedna-foto .rc-foto-a { width: 80%; margin: 0 auto; }
+
+.rc-hvezdy {
+    font-size: 15px;
+    letter-spacing: 4px;
+    color: #6c645e;
+    margin: 0 0 14px;
+}
+.rc-text {
+    font-size: 17px;
+    line-height: 1.7;
+    font-style: italic;
+    margin: 0 0 20px;
+}
+.rc-kdo {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 17px;
+    color: #222;
+}
+.rc-typ {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: normal;
+    font-size: 14px;
+    color: #6c645e;
+    margin-top: 2px;
+}
+
+/* recenze bez fotek: jen text na střed */
+.recenze-bez-foto {
+    display: block;
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .recenze {
+        display: block;
+        padding: 10px 26px;
+    }
+    .rc-fotky { width: 88%; margin: 0 0 26px; padding-bottom: 50px; }
+    .rc-foto-a { width: 68%; border-width: 1px; }
+    .rc-foto-b { width: 46%; }
+    .rc-jedna-foto { padding-bottom: 0; }
+    .rc-jedna-foto .rc-foto-a { width: 75%; margin: 0; }
+    .rc-text { font-size: 16px; }
+    .recenze-bez-foto { text-align: left; }
+}
+
+/* ===== hlavní stránka: pás recenzí ===== */
+.recenze-sekce {
+    background-color: #DDD3C4;
+    padding: 70px 0 60px;
+}
+.recenze-nadpis {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 48px;
+    line-height: 1.1;
+    color: #222;
+    max-width: 950px;
+    margin: 0 auto 30px;
+    padding: 0 40px;
+}
+.recenze-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+.recenze-track::-webkit-scrollbar { display: none; }
+.recenze-track > .recenze {
+    flex: 0 0 100%;
+    box-sizing: border-box;
+    scroll-snap-align: center;
+}
+.recenze-ovladani {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 26px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    color: #222;
+}
+.recenze-sipka {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    border: 1px solid #222;
+    border-radius: 50%;
+    background: transparent;
+    color: #222;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.recenze-sipka:hover { background: #222; color: #DDD3C4; }
+.recenze-pocet { min-width: 54px; text-align: center; }
+.recenze-google {
+    display: block;
+    width: fit-content;
+    margin: 22px auto 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    color: #222;
+    text-decoration: underline !important;
+    text-underline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+    .recenze-sekce { padding: 44px 0 40px; }
+    .recenze-nadpis { font-size: 32px; padding: 0 26px; margin-bottom: 20px; }
+    /* na mobilu vykukuje kraj další recenze, aby bylo jasné, že se dá posouvat */
+    .recenze-track { scroll-padding: 0 26px; gap: 14px; padding: 0 26px; }
+    .recenze-track > .recenze {
+        flex: 0 0 86%;
+        padding: 0;
+        scroll-snap-align: start;
+    }
+    .recenze-track .rc-fotky { width: 100%; }
+}
+
+/* ===== portfolio: recenze mezi bloky fotek ===== */
+.recenze-mezi {
+    background-color: #eee8e5;
+    padding: 70px 0;
+}
+.image-gallery + .recenze-mezi { margin-top: 0; }
+.recenze-mezi + .image-gallery { margin-top: 0; }
+@media (max-width: 32rem) {
+    .recenze-mezi { padding: 30px 0 40px; }
+}
+
+/* ===== ceník: krátká recenze pod cenou ===== */
+.recenze-cenik {
+    max-width: 640px;
+    margin: 10px auto 30px;
+    padding: 0 20px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+}
+.recenze-cenik .rc-text { font-size: 16px; margin-bottom: 12px; }
+.recenze-cenik .rc-kdo { font-size: 15px; }
+@media (max-width: 768px) {
+    .recenze-cenik { text-align: left; padding: 0; }
+}
+
+/* body má place-items:center (grid) – sekce s recenzemi musí mít pevně celou šířku, jinak se roztáhne podle textu */
+.recenze-sekce, .recenze-mezi { justify-self: stretch; width: 100%; max-width: 100vw; min-width: 0; overflow-x: clip; box-sizing: border-box; }
+.recenze-track { width: 100%; box-sizing: border-box; }
+/* nerovné konce sloupců fotek kolem recenze splývají se světlým pásem (místo tmavé mezery) */
+.image-gallery:has(+ .recenze-mezi), .recenze-mezi + .image-gallery { background-color: #eee8e5; }
