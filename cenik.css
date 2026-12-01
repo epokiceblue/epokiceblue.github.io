@@ -751,3 +751,24 @@ body .z-blogu { background: #DDD3C4; }
   .cs-svatby .cenik_vzkaz { margin: 50px -20px 0; }
   .cs-svatby { padding-bottom: 0; }
 }
+
+/* 2026-12-01 (2): nadpis a popis nad fotkami, recenze jako karta vpravo pod balíčky */
+.cs-hlava { max-width: 1100px; margin: 0 auto 44px; }
+.cs-hlava h2 { margin: 0 0 16px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 34px; line-height: 1.15; color: #000; text-transform: lowercase; }
+.cs-hlava .cs-perex { max-width: 780px; margin: 0; }
+.cs-in { align-items: start; }
+.cs .cs-text .recenze-cenik { margin: 34px 0 0; padding: 26px 28px 22px; max-width: none; background: #F7F4EE; text-align: left; }
+.cs .cs-text .recenze-cenik .rc-hl { font-size: 22px; margin: 0 0 10px; }
+.cs .cs-text .recenze-cenik .rc-text { font-size: 14px; margin-bottom: 12px; }
+.cs .cs-text .recenze-cenik .rc-kdo { font-size: 14px; margin: 0; }
+.cs .notes { margin-top: 50px; }
+.cs .notes a { text-decoration: none; font-style: italic; }
+.cs .notes a:hover { text-decoration: underline; }
+video.cs-mala { aspect-ratio: 3 / 4; }
+@media (max-width: 900px) {
+  .cs-hlava { margin-bottom: 30px; }
+  .cs-hlava h2 { font-size: 27px; }
+  .cs .cs-text .recenze-cenik { padding: 22px 20px 18px; margin-top: 30px; }
+  .cs .cs-text .recenze-cenik .rc-hl { font-size: 20px; }
+  .cs .notes { margin-top: 34px; }
+}
