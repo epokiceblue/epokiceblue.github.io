@@ -702,3 +702,52 @@ h2 span::before { content: ""; position: absolute; top: 0; bottom: 0; right: 100
 .cenik_vzkaz blockquote { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 26px; line-height: 1.35; }
 .cenik_vzkaz blockquote span { font-size: 20px; }
 @media (max-width: 900px) { .cenik_vzkaz blockquote { font-size: 21px; } .cenik_vzkaz blockquote span { font-size: 17px; } }
+
+/* ===== 2026-12-01: nový ceník – kategorie v barevných pásech, fotka + balíčky vedle sebe ===== */
+.custom-shape-divider-top-1724510018 { background-color: #ECE6DB; }
+.cs { width: 100%; justify-self: stretch; box-sizing: border-box; padding: 70px 24px 80px; color: #444; }
+.cs-portrety, .cs-znacky { background: #ECE6DB; }
+.cs-svatby { background: #DDD3C4; padding-bottom: 0; }
+body .z-blogu { background: #DDD3C4; }
+.cs-in { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 5fr 6fr; gap: 70px; align-items: center; }
+.cs-otoceno { grid-template-columns: 6fr 5fr; }
+.cs-otoceno .cs-foto { order: 2; }
+.cs-foto { position: relative; padding: 0 60px 60px 0; }
+.cs-otoceno .cs-foto { padding: 0 0 60px 60px; }
+.cs-hl { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; border: 2px solid #222; box-sizing: border-box; }
+.cs-mala { position: absolute; right: 0; bottom: 0; width: 42%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; box-sizing: border-box; border: 2px solid #222; }
+.cs-otoceno .cs-mala { right: auto; left: 0; }
+.cs-text h2 { margin: 0 0 18px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 34px; line-height: 1.15; color: #000; text-transform: lowercase; }
+.cs-perex { margin: 0 0 30px; line-height: 1.7; font-size: 15px; }
+.cs-balicky { border-top: 1px solid #2F3B2C; }
+.cs-bal { padding: 16px 0 18px; border-bottom: 1px solid rgba(47,59,44,.35); }
+.cs-bal p { margin: 0; font-size: 15px; line-height: 1.6; }
+.cs-bal .cs-bal-hl { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 4px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 19px; color: #222; }
+.cs-cena { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 500; font-size: 24px; color: #2F3B2C; white-space: nowrap; }
+.cs-pozn { margin: 16px 0 0; font-size: 15px; }
+.cs .recenze-cenik { margin: 60px auto 10px; }
+.cs .notes { max-width: 1100px; margin: 30px auto 0; padding: 0; columns: 2; column-gap: 60px; font-size: 15px; line-height: 1.6; }
+.cs .notes li { position: relative; padding-left: 18px; margin-bottom: 10px; break-inside: avoid; }
+.cs .notes li::before { content: "~"; position: absolute; left: 0; color: #2F3B2C; }
+.cs .notes a { color: #2F3B2C; text-decoration: underline; text-underline-offset: 3px; }
+.cs-platnost { max-width: 1100px; margin: 6px auto 0; font-size: 13px; opacity: .75; }
+.cs-tlacitka { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+.cs-btn { display: inline-block; padding: 12px 28px; border: 2px solid #2F3B2C; border-radius: 999px; background: #2F3B2C; color: #F7F4EE; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 16px; transition: background .2s, color .2s; }
+.cs-btn:hover { background: #3c4b38; border-color: #3c4b38; }
+.cs-btn-obrys { background: transparent; color: #2F3B2C; }
+.cs-btn-obrys:hover { background: #2F3B2C; color: #F7F4EE; border-color: #2F3B2C; }
+.cs-svatby .cenik_vzkaz { margin: 80px -24px 0; }
+@media (max-width: 900px) {
+  .cs { padding: 50px 20px 60px; }
+  .cs-in, .cs-otoceno { grid-template-columns: 1fr; gap: 36px; }
+  .cs-otoceno .cs-foto { order: 0; padding: 0 50px 50px 0; }
+  .cs-otoceno .cs-mala { left: auto; right: 0; }
+  .cs-foto { padding: 0 50px 50px 0; max-width: 460px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+  .cs-hl, .cs-mala { border-width: 1px; }
+  .cs-text h2 { font-size: 27px; }
+  .cs .notes { columns: 1; }
+  .cs-tlacitka { flex-direction: column; align-items: center; }
+  .cs-btn { width: 100%; max-width: 320px; text-align: center; box-sizing: border-box; font-size: 15px; }
+  .cs-svatby .cenik_vzkaz { margin: 50px -20px 0; }
+  .cs-svatby { padding-bottom: 0; }
+}
