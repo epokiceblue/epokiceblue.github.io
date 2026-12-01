@@ -938,3 +938,22 @@ html, body { background-color: #eee8e5; }
 .text_white { background-color: transparent; }
 .k-uvod-text .k-hl { margin: 0 0 14px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 40px; line-height: 1.1; color: #222; }
 @media (max-width: 768px) { .k-uvod-text .k-hl { font-size: 32px; } }
+
+/* 2026-12-01 (2): barvy kontaktu sjednocené – světle béžová nahoře, písková o mně, zelené FAQ se zrnem, tmavý konec stránky */
+html, body, .custom-shape-divider-top-1724510018 { background-color: #ECE6DB; }
+.muzes { background-color: #ECE6DB; }
+.k-uvod-text .k-hl { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 600; font-size: 44px; }
+.k-uvod-text .k-ps { font-family: 'Montserrat', sans-serif; font-style: italic; font-weight: 600; font-size: 17px; }
+.k-omne-in { grid-template-areas: "neznate foto" "text foto"; }
+.k-omne-in .k-neznate { grid-area: neznate; align-self: end; margin: 0 0 8px; font-family: 'Montserrat', sans-serif; font-size: 15px; color: #6c645e; }
+.k-omne-foto { grid-area: foto; }
+.k-omne-text { grid-area: text; align-self: start; }
+.modre_pozadie { background-color: #2F3B2C; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.085 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); background-size: 300px 300px; }
+.informacie { background-color: #222; color: #bdb6ad; padding: 50px 0 10px; }
+.informacie strong, .informacie div[style*="font-weight"] { color: #ECE6DB; }
+@media (max-width: 768px) {
+    .k-uvod-text .k-hl { font-size: 36px; }
+    .k-omne-in { grid-template-areas: "neznate" "foto" "text"; }
+    .k-omne-in .k-neznate { text-align: center; margin-bottom: 16px; }
+    .informacie { padding: 36px 0 6px; }
+}

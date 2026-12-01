@@ -443,3 +443,5 @@
     .konec-foto { align-items: flex-end; }
     .konec-foto .konec-in { padding: 0 0 56px; }
 }
+/* galerie končí přesně na nejkratším sloupci (žádná světlá čára pod fotkami) */
+.image-gallery > div.galerie-sloupce { overflow: hidden; }

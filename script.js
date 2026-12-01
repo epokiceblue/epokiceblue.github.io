@@ -67,6 +67,7 @@ document.querySelectorAll('.process li strong').forEach(title => {
     galleries.forEach(g => { g._fotky = Array.from(g.querySelectorAll('img')); g._n = 0; });
     // konce sloupců v jedné rovině: poslední fotka v každém sloupci se jemně ořízne (object-fit: cover), aby nevznikaly schody
     function zarovnej(g) {
+        g.style.height = '';
         const sloupce = Array.from(g.querySelectorAll(':scope > .galerie-sloupec'));
         if (sloupce.length < 2) return;
         g.querySelectorAll('.galerie-konec').forEach(img => { img.style.aspectRatio = ''; img.style.objectFit = ''; img.classList.remove('galerie-konec'); });
@@ -88,6 +89,8 @@ document.querySelectorAll('.process li strong').forEach(title => {
                 img.classList.add('galerie-konec');
             });
         });
+        const nejnizsi = Math.min(...sloupce.map(s => s.getBoundingClientRect().height));
+        if (nejnizsi) g.style.height = Math.floor(nejnizsi) + 'px';
     }
     function rozloz() {
         const n = pocetSloupcu();
