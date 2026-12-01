@@ -786,3 +786,19 @@ video.cs-mala { aspect-ratio: 3 / 4; }
   .cs .notes { margin-top: 40px; }
   .cs-svatby .cenik_vzkaz blockquote span { font-size: 15px; }
 }
+
+/* 2026-12-01 (4): recenze jako samostatný pruh přes celou šířku, úprava koláže ve vzkazu */
+.cs-recenze { margin: 70px -24px 0; padding: 56px 24px; background: #DDD3C4; }
+.cs-svatby .cs-recenze { background: #ECE6DB; }
+.cs-recenze .recenze-cenik { max-width: 720px; margin: 0 auto; padding: 0; text-align: center; }
+.cs-recenze .recenze-cenik .rc-hl { margin: 0 0 14px; }
+.cs-recenze .recenze-cenik .rc-text { margin: 0 auto 14px; }
+.cs-recenze .recenze-cenik .rc-kdo { margin: 0; }
+.cs-recenze + .notes { margin-top: 56px; }
+.cs-svatby .cenik_vzkaz .vz1 { top: 100px; }
+.cs-svatby .cenik_vzkaz .vz4 { bottom: 40px; }
+@media (max-width: 900px) {
+  .cs-recenze { margin: 44px -20px 0; padding: 40px 22px; }
+  .cs-recenze .recenze-cenik { text-align: left; }
+  .cs-recenze + .notes { margin-top: 40px; }
+}
