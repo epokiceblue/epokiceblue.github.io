@@ -290,3 +290,15 @@
     .rv-hl { font-size: 28px; }
     .rv .recenze-ovladani { left: auto; padding: 0 26px 40px; }
 }
+
+/* v4 (2026-12-01): fotky těsně vedle sebe, menší řádkování, tmavě šedá */
+.rv-dve img + img { border-left: none; }
+.rv-text blockquote { line-height: 1.6; }
+.rv-hl, .rv-kdo { color: #333; }
+.rv-jedna img { object-position: 60% 30%; }
+@media (max-width: 768px) { .rv-dve img + img { border-left: none; } }
+@media (min-width: 769px) {
+    .rv-slide { height: 580px; min-height: 0; }
+    .rv-foto { height: 580px; overflow: hidden; }
+    .rv-foto img { height: 580px; }
+}
