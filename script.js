@@ -129,3 +129,31 @@ document.querySelectorAll('.process li strong').forEach(title => {
     window._zarovnej = () => galleries.forEach(zarovnej);
     window.addEventListener('resize', () => { rozloz(); galleries.forEach(zarovnej); });
 })();
+
+/* měření kliknutí na kontakt a odeslání formuláře (Google Analytics, jen se souhlasem v cookie liště) */
+(function () {
+    if (typeof gtag !== 'function') return;
+    document.addEventListener('click', function (e) {
+        var a = e.target.closest ? e.target.closest('a') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '', ev = null;
+        if (/contact\.html/.test(h)) ev = 'klik_na_kontakt';
+        else if (h.indexOf('mailto:') === 0) ev = 'klik_na_email';
+        else if (/instagram\.com/.test(h)) ev = 'klik_na_instagram';
+        else if (/facebook\.com/.test(h)) ev = 'klik_na_facebook';
+        else if (/o-mne\.html/.test(h)) ev = 'klik_o_mne';
+        if (ev) gtag('event', ev, { text_tlacitka: (a.textContent || '').trim().slice(0, 80), stranka: location.pathname, transport_type: 'beacon' });
+    }, true);
+    var f = document.querySelector('form[action*="formspree"]');
+    if (f) f.addEventListener('submit', function () { gtag('event', 'odeslany_formular', { stranka: location.pathname, transport_type: 'beacon' }); });
+})();
+
+/* Ochrana fotek: na fotkách nejde pravé tlačítko (Uložit obrázek), přetažení myší ani dlouhý stisk na mobilu. */
+(function () {
+    var styl = document.createElement('style');
+    styl.textContent = 'img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;}';
+    document.head.appendChild(styl);
+    function jeFotka(t) { return t && (t.tagName === 'IMG' || (t.closest && t.closest('picture'))); }
+    document.addEventListener('contextmenu', function (e) { if (jeFotka(e.target)) e.preventDefault(); });
+    document.addEventListener('dragstart', function (e) { if (jeFotka(e.target)) e.preventDefault(); });
+})();

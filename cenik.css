@@ -702,3 +702,134 @@ h2 span::before { content: ""; position: absolute; top: 0; bottom: 0; right: 100
 .cenik_vzkaz blockquote { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 26px; line-height: 1.35; }
 .cenik_vzkaz blockquote span { font-size: 20px; }
 @media (max-width: 900px) { .cenik_vzkaz blockquote { font-size: 21px; } .cenik_vzkaz blockquote span { font-size: 17px; } }
+
+/* ===== 2026-12-01: nový ceník – kategorie v barevných pásech, fotka + balíčky vedle sebe ===== */
+.custom-shape-divider-top-1724510018 { background-color: #ECE6DB; }
+.cs { width: 100%; justify-self: stretch; box-sizing: border-box; padding: 70px 24px 80px; color: #444; }
+.cs-portrety, .cs-znacky { background: #ECE6DB; }
+.cs-svatby { background: #DDD3C4; padding-bottom: 0; }
+body .z-blogu { background: #DDD3C4; }
+.cs-in { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 5fr 6fr; gap: 70px; align-items: center; }
+.cs-otoceno { grid-template-columns: 6fr 5fr; }
+.cs-otoceno .cs-foto { order: 2; }
+.cs-foto { position: relative; padding: 0 60px 60px 0; }
+.cs-otoceno .cs-foto { padding: 0 0 60px 60px; }
+.cs-hl { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; border: 2px solid #222; box-sizing: border-box; }
+.cs-mala { position: absolute; right: 0; bottom: 0; width: 42%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; box-sizing: border-box; border: 2px solid #222; }
+.cs-otoceno .cs-mala { right: auto; left: 0; }
+.cs-text h2 { margin: 0 0 18px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 34px; line-height: 1.15; color: #000; text-transform: lowercase; }
+.cs-perex { margin: 0 0 30px; line-height: 1.7; font-size: 15px; }
+.cs-balicky { border-top: 1px solid #2F3B2C; }
+.cs-bal { padding: 16px 0 18px; border-bottom: 1px solid rgba(47,59,44,.35); }
+.cs-bal p { margin: 0; font-size: 15px; line-height: 1.6; }
+.cs-bal .cs-bal-hl { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 4px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 19px; color: #222; }
+.cs-cena { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 500; font-size: 24px; color: #2F3B2C; white-space: nowrap; }
+.cs-pozn { margin: 16px 0 0; font-size: 15px; }
+.cs .recenze-cenik { margin: 60px auto 10px; }
+.cs .notes { max-width: 1100px; margin: 30px auto 0; padding: 0; columns: 2; column-gap: 60px; font-size: 15px; line-height: 1.6; }
+.cs .notes li { position: relative; padding-left: 18px; margin-bottom: 10px; break-inside: avoid; }
+.cs .notes li::before { content: "~"; position: absolute; left: 0; color: #2F3B2C; }
+.cs .notes a { color: #2F3B2C; text-decoration: underline; text-underline-offset: 3px; }
+.cs-platnost { max-width: 1100px; margin: 6px auto 0; font-size: 13px; opacity: .75; }
+.cs-tlacitka { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+.cs-btn { display: inline-block; padding: 12px 28px; border: 2px solid #2F3B2C; border-radius: 999px; background: #2F3B2C; color: #F7F4EE; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 16px; transition: background .2s, color .2s; }
+.cs-btn:hover { background: #3c4b38; border-color: #3c4b38; }
+.cs-btn-obrys { background: transparent; color: #2F3B2C; }
+.cs-btn-obrys:hover { background: #2F3B2C; color: #F7F4EE; border-color: #2F3B2C; }
+.cs-svatby .cenik_vzkaz { margin: 80px -24px 0; }
+@media (max-width: 900px) {
+  .cs { padding: 50px 20px 60px; }
+  .cs-in, .cs-otoceno { grid-template-columns: 1fr; gap: 36px; }
+  .cs-otoceno .cs-foto { order: 0; padding: 0 50px 50px 0; }
+  .cs-otoceno .cs-mala { left: auto; right: 0; }
+  .cs-foto { padding: 0 50px 50px 0; max-width: 460px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+  .cs-hl, .cs-mala { border-width: 1px; }
+  .cs-text h2 { font-size: 27px; }
+  .cs .notes { columns: 1; }
+  .cs-tlacitka { flex-direction: column; align-items: center; }
+  .cs-btn { width: 100%; max-width: 320px; text-align: center; box-sizing: border-box; font-size: 15px; }
+  .cs-svatby .cenik_vzkaz { margin: 50px -20px 0; }
+  .cs-svatby { padding-bottom: 0; }
+}
+
+/* 2026-12-01 (2): nadpis a popis nad fotkami, recenze jako karta vpravo pod balíčky */
+.cs-hlava { max-width: 1100px; margin: 0 auto 44px; }
+.cs-hlava h2 { margin: 0 0 16px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 34px; line-height: 1.15; color: #000; text-transform: lowercase; }
+.cs-hlava .cs-perex { max-width: 780px; margin: 0; }
+.cs-in { align-items: start; }
+.cs .cs-text .recenze-cenik { margin: 34px 0 0; padding: 26px 28px 22px; max-width: none; background: #F7F4EE; text-align: left; }
+.cs .cs-text .recenze-cenik .rc-hl { font-size: 22px; margin: 0 0 10px; }
+.cs .cs-text .recenze-cenik .rc-text { font-size: 14px; margin-bottom: 12px; }
+.cs .cs-text .recenze-cenik .rc-kdo { font-size: 14px; margin: 0; }
+.cs .notes { margin-top: 50px; }
+.cs .notes a { text-decoration: none; font-style: italic; }
+.cs .notes a:hover { text-decoration: underline; }
+video.cs-mala { aspect-ratio: 3 / 4; }
+@media (max-width: 900px) {
+  .cs-hlava { margin-bottom: 30px; }
+  .cs-hlava h2 { font-size: 27px; }
+  .cs .cs-text .recenze-cenik { padding: 22px 20px 18px; margin-top: 30px; }
+  .cs .cs-text .recenze-cenik .rc-hl { font-size: 20px; }
+  .cs .notes { margin-top: 34px; }
+}
+
+/* 2026-12-01 (3): delší popis, balíčky na střed koláže, víc vzduchu, vzkaz na zelené */
+.cs-hlava .cs-perex { max-width: none; }
+.cs-in { align-items: center; }
+.cs-hlava { margin-bottom: 64px; }
+.cs .notes { margin-top: 72px; }
+.cs-svatby .cenik_vzkaz { background: #2F3B2C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.27 0 0 0 0 0.25 0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); background-size: 300px 300px; }
+.cs-svatby .cenik_vzkaz blockquote { color: #F7F4EE; }
+.cs-svatby .cenik_vzkaz blockquote span { font-family: 'Montserrat', sans-serif; font-style: normal; font-weight: 400; font-size: 16px; letter-spacing: .5px; }
+@media (max-width: 900px) {
+  .cs-hlava { margin-bottom: 36px; }
+  .cs .notes { margin-top: 40px; }
+  .cs-svatby .cenik_vzkaz blockquote span { font-size: 15px; }
+}
+
+/* 2026-12-01 (4): recenze jako samostatný pruh přes celou šířku, úprava koláže ve vzkazu */
+.cs-recenze { margin: 70px -24px 0; padding: 56px 24px; background: #DDD3C4; }
+.cs-svatby .cs-recenze { background: #ECE6DB; }
+.cs-recenze .recenze-cenik { max-width: 720px; margin: 0 auto; padding: 0; text-align: center; }
+.cs-recenze .recenze-cenik .rc-hl { margin: 0 0 14px; }
+.cs-recenze .recenze-cenik .rc-text { margin: 0 auto 14px; }
+.cs-recenze .recenze-cenik .rc-kdo { margin: 0; }
+.cs-recenze + .notes { margin-top: 56px; }
+.cs-svatby .cenik_vzkaz .vz1 { top: 100px; }
+.cs-svatby .cenik_vzkaz .vz4 { bottom: 40px; }
+@media (max-width: 900px) {
+  .cs-recenze { margin: 44px -20px 0; padding: 40px 22px; }
+  .cs-recenze .recenze-cenik { text-align: left; }
+  .cs-recenze + .notes { margin-top: 40px; }
+}
+
+/* 2026-12-01 (5): portréty tmavě béžová, svatby latté, recenze vždy světlejší odstín, blog zelený */
+.cs-portrety { background: #DDD3C4; }
+.cs-portrety .cs-recenze { background: #ECE6DB; }
+.cs-svatby { background: #CDBEAA; }
+.cs-svatby .cs-recenze { background: #E4DACD; }
+.cs-znacky { background: #ECE6DB; }
+.custom-shape-divider-top-1724510018 { background-color: #DDD3C4; }
+body .z-blogu { background: #2F3B2C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.27 0 0 0 0 0.25 0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); background-size: 300px 300px; color: #E9E3D8; }
+body .z-blogu h2, body .z-blogu .zb-karta h3 { color: #F7F4EE; }
+body .z-blogu .zb-karta, body .z-blogu .zb-karta span, body .z-blogu .zb-karta p { color: #E9E3D8; }
+body .z-blogu .zb-karta img { border-color: #F7F4EE; }
+body .z-blogu .zb-vse { color: #F7F4EE; border-color: #F7F4EE; }
+
+/* 2026-12-01 (6): svatby studenější hnědá, produktové stejně jako portréty */
+.cs-svatby { background: #BDB0A6; }
+.cs-svatby .cs-recenze { background: #CDC2B9; }
+.cs-znacky { background: #DDD3C4; }
+
+/* 2026-12-01 (7): odrážky v rozbalovacím „co je dobré vědět“ – na počítači otevřené bez nadpisu, na mobilu zavřené */
+.cs-vic > summary { display: none; }
+@media (max-width: 900px) {
+  .cs-vic { margin-top: 36px; border-top: 1px solid rgba(47,59,44,.35); border-bottom: 1px solid rgba(47,59,44,.35); }
+  .cs-recenze + .cs-vic { margin-top: 36px; }
+  .cs-vic > summary { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; cursor: pointer; list-style: none; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 16px; color: #2F3B2C; }
+  .cs-vic > summary::-webkit-details-marker { display: none; }
+  .cs-vic > summary::after { content: "+"; font-weight: 400; font-size: 24px; line-height: 1; transition: transform .2s; }
+  .cs-vic[open] > summary::after { transform: rotate(45deg); }
+  .cs-vic .notes { margin: 0 0 18px; }
+  .cs-vic + .cs-platnost { margin-top: 10px; }
+}
