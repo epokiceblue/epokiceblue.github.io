@@ -1290,3 +1290,30 @@ html.menu-open {
     .sluzba_video { left: auto; right: -16%; width: 36%; bottom: -14px; border-width: 1px; }
     #sluzba-firmy .sluzba_hlavni { width: 74%; margin-left: 7%; }
 }
+
+/* 2026-12-01: Playfair Display italic jako akcent v pozdravu „Ahoj, já jsem Sofi!“ */
+.ahoj { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 500; font-size: 38px; line-height: 1.15; margin: 0 0 4px; }
+@media (max-width: 768px) { .ahoj { font-size: 32px; } }
+
+/* 2026-12-01: „Ahoj“ tučnější (Playfair 600) */
+.ahoj { font-weight: 600; }
+
+/* 2026-12-01: „Co vlastně dělám“ – název kategorie v Playfair nad textem (nepřekrývá fotku), horní nadpis tlumeně v tmavě zelené */
+#sluzbyTrack .sluzba_nadpis {
+    position: static;
+    margin: 0 0 18px 0;
+    max-width: none;
+    white-space: normal;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 54px;
+    line-height: 1.05;
+    color: #F7F4EE;
+}
+#sluzbyTrack .sluzba_nadpis br { display: none; }
+.kokot_2 .codelam_text h { font-size: 22px; color: #AEB8A6; }
+.kokot_2 .codelam_text p { font-size: 14px; color: #AEB8A6; opacity: 1; }
+@media (max-width: 768px) {
+    #sluzbyTrack .sluzba_nadpis { font-size: 44px; margin-top: 24px; }
+}
