@@ -820,3 +820,16 @@ body .z-blogu .zb-vse { color: #F7F4EE; border-color: #F7F4EE; }
 .cs-svatby { background: #BDB0A6; }
 .cs-svatby .cs-recenze { background: #CDC2B9; }
 .cs-znacky { background: #DDD3C4; }
+
+/* 2026-12-01 (7): odrážky v rozbalovacím „co je dobré vědět“ – na počítači otevřené bez nadpisu, na mobilu zavřené */
+.cs-vic > summary { display: none; }
+@media (max-width: 900px) {
+  .cs-vic { margin-top: 36px; border-top: 1px solid rgba(47,59,44,.35); border-bottom: 1px solid rgba(47,59,44,.35); }
+  .cs-recenze + .cs-vic { margin-top: 36px; }
+  .cs-vic > summary { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; cursor: pointer; list-style: none; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 16px; color: #2F3B2C; }
+  .cs-vic > summary::-webkit-details-marker { display: none; }
+  .cs-vic > summary::after { content: "+"; font-weight: 400; font-size: 24px; line-height: 1; transition: transform .2s; }
+  .cs-vic[open] > summary::after { transform: rotate(45deg); }
+  .cs-vic .notes { margin: 0 0 18px; }
+  .cs-vic + .cs-platnost { margin-top: 10px; }
+}

@@ -2,7 +2,7 @@
 .z-blogu{width:100%;background:#ECE6DB;font-family:'Poppins',sans-serif;color:#555;justify-self:stretch;box-sizing:border-box;padding:56px 24px 64px}
 .z-blogu-in{max-width:1000px;margin:0 auto}
 .z-blogu h2{margin:0 0 6px;text-align:center!important;font-size:1.5em;font-weight:700;color:#000;text-transform:lowercase;text-align:left}
-.z-blogu .zb-perex{margin:0 auto 30px;max-width:560px;font-size:15px;text-align:center}
+.z-blogu .zb-perex{margin:0 auto 30px;max-width:560px;font-size:15px;line-height:1.6;text-align:center}
 .zb-karty{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,300px));gap:36px;justify-content:center}
 .zb-karta{display:block;text-decoration:none;color:inherit}
 .zb-karta img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border:1px solid #222;box-sizing:border-box}
