@@ -884,3 +884,57 @@ html.menu-open {
     .faq-item h3 { font-size: 15px; line-height: 1.4; padding: 10px 26px 10px 0; }
     .faq-answer, .faq-answer p { font-size: 14px; line-height: 1.6; }
 }
+
+/* ===== 2026-12-01: kontakt v jednotném stylu webu (šedá vlna nahoře, béžové pozadí, úvod bez tučného textu, „pro ty, co mě ještě neznají…“) ===== */
+html, body { background-color: #eee8e5; }
+.custom-shape-divider-top-1724510018 { position: relative; width: 100%; overflow: hidden; line-height: 0; background-color: #eee8e5; justify-self: stretch; }
+.custom-shape-divider-top-1724510018 svg { position: relative; display: block; width: calc(200% + 4px); margin-left: -2px; height: 100px; transform: rotateY(180deg); }
+.custom-shape-divider-top-1724510018 .shape-fill { fill: #222222; }
+
+.k-uvod {
+    justify-self: stretch;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto 50px;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    align-items: center;
+    column-gap: 60px;
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+}
+.k-kruh img { display: block; width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; object-fit: cover; }
+.k-hl { margin: 0 0 14px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 40px; line-height: 1.1; color: #222; }
+.k-uvod-text p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; }
+.k-uvod-text .k-ps { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 600; font-size: 24px; color: #333; margin: 6px 0 10px; }
+.k-uvod-text .k-misto { font-size: 14px; color: #6c645e; margin: 0; }
+
+.k-form-nadpis { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 28px; text-transform: none; color: #222; margin: 0 0 6px; }
+
+.k-omne { justify-self: stretch; width: 100%; box-sizing: border-box; background-color: #DDD3C4; padding: 80px 40px; }
+.k-omne-in { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 1fr 360px; column-gap: 70px; align-items: center; }
+.k-omne-foto { order: 2; }
+.k-omne-foto img { display: block; width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; object-fit: cover; }
+.k-omne-text { font-family: 'Montserrat', sans-serif; color: #333; }
+.k-omne-text p { margin: 0 0 16px; font-size: 16px; line-height: 1.65; }
+.k-omne-text .k-neznate { color: #6c645e; font-size: 15px; margin-bottom: 8px; }
+.k-omne-text .ahoj { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 600; font-size: 38px; line-height: 1.15; color: #222; margin: 0 0 4px; }
+.k-omne-text .k-motto { font-style: italic; margin-bottom: 22px; }
+
+@media (max-width: 768px) {
+    .custom-shape-divider-top-1724510018 svg { height: 50px; }
+    .k-uvod { grid-template-columns: 1fr; padding: 0 26px; margin: 20px auto 40px; }
+    .k-kruh { width: 62%; max-width: 260px; margin: 0 auto 26px; }
+    .k-hl { font-size: 32px; }
+    .k-uvod-text p { font-size: 16px; }
+    .k-form-nadpis { font-size: 24px; }
+    .k-omne { padding: 50px 26px; }
+    .k-omne-in { grid-template-columns: 1fr; }
+    .k-omne-foto { order: 0; width: 62%; max-width: 260px; margin: 0 auto 28px; }
+    .k-omne-text .ahoj { font-size: 32px; }
+}
+.text_white { background-color: transparent; }
+.k-uvod-text .k-hl { margin: 0 0 14px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 40px; line-height: 1.1; color: #222; }
+@media (max-width: 768px) { .k-uvod-text .k-hl { font-size: 32px; } }

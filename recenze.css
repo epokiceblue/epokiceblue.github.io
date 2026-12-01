@@ -422,3 +422,24 @@
     .konec-in h2 { font-size: 34px; margin-bottom: 26px; }
     .konec-btn { padding: 14px 28px; font-size: 15px; }
 }
+
+/* v8 (2026-12-01): text na konci portfolia o kousek níž (do středu fotky), u produktových na mobilu dole, ať nezakrývá obličej; citáty o stupeň tučnější */
+.konec-in { padding-top: 12vh; }
+@media (max-width: 768px) {
+    .konec-in { padding-top: 8vh; }
+    .konec-dole { align-items: flex-end; }
+    .konec-dole .konec-in { padding: 0 0 56px; }
+}
+.rv-hl, .rc-hl { font-weight: 500; }
+
+/* galerie vždy přes celou šířku (i než se líné fotky načtou) – kvůli zarovnání konců sloupců */
+.image-gallery { justify-self: stretch; width: 100%; box-sizing: border-box; }
+/* mobil: poslední fotka v bloku přes celou šířku, aby vedle ní nezůstal prázdný obdélník před pásem s recenzí / velkou fotkou */
+@media (max-width: 32rem) {
+    .gallery-zigzag { padding-bottom: 0; }
+    .gallery-zigzag > div > img:last-child { width: 100% !important; margin: 0 !important; margin-top: 24px !important; box-shadow: none; }
+}
+@media (max-width: 768px) {
+    .konec-foto { align-items: flex-end; }
+    .konec-foto .konec-in { padding: 0 0 56px; }
+}

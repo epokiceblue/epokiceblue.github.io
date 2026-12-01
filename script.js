@@ -65,6 +65,30 @@ document.querySelectorAll('.process li strong').forEach(title => {
     const pocetSloupcu = () => window.matchMedia('(max-width: 32rem)').matches ? 1
         : window.matchMedia('(max-width: 80rem)').matches ? 2 : 4;
     galleries.forEach(g => { g._fotky = Array.from(g.querySelectorAll('img')); g._n = 0; });
+    // konce sloupců v jedné rovině: poslední fotka v každém sloupci se jemně ořízne (object-fit: cover), aby nevznikaly schody
+    function zarovnej(g) {
+        const sloupce = Array.from(g.querySelectorAll(':scope > .galerie-sloupec'));
+        if (sloupce.length < 2) return;
+        g.querySelectorAll('.galerie-konec').forEach(img => { img.style.aspectRatio = ''; img.style.objectFit = ''; img.classList.remove('galerie-konec'); });
+        const vysky = sloupce.map(s => s.getBoundingClientRect().height);
+        if (!Math.max(...vysky)) return;
+        const cil = vysky.reduce((a, b) => a + b, 0) / vysky.length;
+        sloupce.forEach((s, i) => {
+            // rozdíl se rozloží až do 2 posledních fotek ve sloupci, každá se ořízne nanejvýš mírně
+            let zbyva = cil - vysky[i];
+            const fotky = Array.from(s.children).slice(-2).reverse();
+            fotky.forEach(img => {
+                if (Math.abs(zbyva) < 1) return;
+                const r = img.getBoundingClientRect();
+                if (!r.height) return;
+                const nova = Math.min(r.height * 1.6, Math.max(r.height * 0.6, r.height + zbyva));
+                zbyva -= nova - r.height;
+                img.style.aspectRatio = r.width + ' / ' + nova;
+                img.style.objectFit = 'cover';
+                img.classList.add('galerie-konec');
+            });
+        });
+    }
     function rozloz() {
         const n = pocetSloupcu();
         galleries.forEach(g => {
@@ -73,9 +97,11 @@ document.querySelectorAll('.process li strong').forEach(title => {
             g.innerHTML = '';
             if (n === 1) {
                 g.classList.remove('galerie-sloupce');
+                g._fotky.forEach(img => { img.style.aspectRatio = ''; img.style.objectFit = ''; img.classList.remove('galerie-konec'); });
                 g._fotky.forEach(img => g.appendChild(img));
                 return;
             }
+            g._fotky.forEach(img => { img.style.aspectRatio = ''; img.style.objectFit = ''; img.classList.remove('galerie-konec'); });
             g.classList.add('galerie-sloupce');
             const sloupce = [], vysky = [];
             for (let i = 0; i < n; i++) {
@@ -90,8 +116,13 @@ document.querySelectorAll('.process li strong').forEach(title => {
                 sloupce[i].appendChild(img);
                 vysky[i] += h / w;
             });
+            zarovnej(g);
         });
     }
     rozloz();
-    window.addEventListener('resize', rozloz);
+    requestAnimationFrame(() => galleries.forEach(zarovnej));
+    window.addEventListener('load', () => galleries.forEach(zarovnej));
+    galleries.forEach(g => g._fotky.forEach(img => { if (!img.complete) img.addEventListener('load', () => zarovnej(g), { once: true }); }));
+    window._zarovnej = () => galleries.forEach(zarovnej);
+    window.addEventListener('resize', () => { rozloz(); galleries.forEach(zarovnej); });
 })();
