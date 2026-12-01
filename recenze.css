@@ -445,3 +445,8 @@
 }
 /* galerie končí přesně na nejkratším sloupci (žádná světlá čára pod fotkami) */
 .image-gallery > div.galerie-sloupce { overflow: hidden; }
+
+/* 2026-12-01: recenze hned pod „o mně“ (písková) – světlejší pás, aby se oddělily */
+.rv, .rv-pas { background-color: #ECE6DB; }
+.rv-dve img + img { border-left-color: #ECE6DB; }
+.rv .recenze-sipka:hover { color: #ECE6DB; }
