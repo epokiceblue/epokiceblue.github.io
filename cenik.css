@@ -802,3 +802,16 @@ video.cs-mala { aspect-ratio: 3 / 4; }
   .cs-recenze .recenze-cenik { text-align: left; }
   .cs-recenze + .notes { margin-top: 40px; }
 }
+
+/* 2026-12-01 (5): portréty tmavě béžová, svatby latté, recenze vždy světlejší odstín, blog zelený */
+.cs-portrety { background: #DDD3C4; }
+.cs-portrety .cs-recenze { background: #ECE6DB; }
+.cs-svatby { background: #CDBEAA; }
+.cs-svatby .cs-recenze { background: #E4DACD; }
+.cs-znacky { background: #ECE6DB; }
+.custom-shape-divider-top-1724510018 { background-color: #DDD3C4; }
+body .z-blogu { background: #2F3B2C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.27 0 0 0 0 0.25 0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); background-size: 300px 300px; color: #E9E3D8; }
+body .z-blogu h2, body .z-blogu .zb-karta h3 { color: #F7F4EE; }
+body .z-blogu .zb-karta, body .z-blogu .zb-karta span, body .z-blogu .zb-karta p { color: #E9E3D8; }
+body .z-blogu .zb-karta img { border-color: #F7F4EE; }
+body .z-blogu .zb-vse { color: #F7F4EE; border-color: #F7F4EE; }
