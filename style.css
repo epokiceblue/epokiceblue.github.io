@@ -1290,3 +1290,6 @@ html.menu-open {
     .sluzba_video { left: auto; right: -16%; width: 36%; bottom: -14px; border-width: 1px; }
     #sluzba-firmy .sluzba_hlavni { width: 74%; margin-left: 7%; }
 }
+
+/* 2026-12-01: Playfair Display italic jako akcent i v mottu pod „Ahoj, já jsem Sofi“ */
+.motto { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 400; font-size: 1.25em; }

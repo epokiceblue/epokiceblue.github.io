@@ -697,3 +697,8 @@ h2 span::before { content: ""; position: absolute; top: 0; bottom: 0; right: 100
   .cenik_vzkaz blockquote span { margin-top: 12px; font-size: 16px; }
 }
 .cenik_omne_odkaz { color: #F7F4EE; text-underline-offset: 4px; }
+
+/* 2026-12-01: vzkaz u svateb v písmu Playfair Display (jako citáty v recenzích) */
+.cenik_vzkaz blockquote { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 26px; line-height: 1.35; }
+.cenik_vzkaz blockquote span { font-size: 20px; }
+@media (max-width: 900px) { .cenik_vzkaz blockquote { font-size: 21px; } .cenik_vzkaz blockquote span { font-size: 17px; } }

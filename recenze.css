@@ -302,3 +302,85 @@
     .rv-foto { height: 580px; overflow: hidden; }
     .rv-foto img { height: 580px; }
 }
+
+/* v5 (2026-12-01): recenze v portfoliu a ceníku ve stejném stylu jako na hlavní stránce (citát Playfair, text, jméno) */
+.rc-hl {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 1.2;
+    color: #333;
+    margin: 0 0 20px;
+}
+.recenze-bez-foto .rc-text, .recenze-cenik .rc-text { font-style: normal; font-size: 15px; line-height: 1.6; color: #444; margin-bottom: 18px; }
+.rc-kdo { font-weight: 600; font-size: 15px; letter-spacing: 1px; color: #333; }
+.rc-typ { display: inline; font-family: 'Poppins', sans-serif; font-size: 15px; color: #6c645e; margin: 0; }
+.rc-typ::before { content: " · "; }
+.recenze-cenik .rc-hl { font-size: 28px; }
+@media (max-width: 768px) {
+    .rc-hl { font-size: 27px; }
+    .recenze-cenik .rc-hl { font-size: 24px; }
+}
+
+/* v6 (2026-12-01): konec portfolia – velká fotka s odkazem na kontakt (jako „chci mít nadčasový fotky“ na hlavní stránce) + tlačítko o mně */
+.konec-foto {
+    justify-self: stretch;
+    width: 100%;
+    height: 85vh;
+    min-height: 480px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    clip-path: inset(0);
+    overflow: hidden;
+    box-sizing: border-box;
+    padding: 0 26px;
+}
+.konec-foto::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), var(--konec-foto) center / cover no-repeat;
+    will-change: transform;
+    z-index: 0;
+}
+.konec-foto a {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 1.1;
+    color: #fff;
+    text-decoration: none;
+}
+.konec-dal {
+    justify-self: stretch;
+    width: 100%;
+    background-color: #F7F4EE;
+    padding: 50px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+.konec-dal a {
+    display: inline-block;
+    padding: 12px 30px;
+    border: 1px solid #222;
+    border-radius: 999px;
+    color: #222;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    transition: background 0.2s, color 0.2s;
+}
+.konec-dal a:hover { background: #222; color: #F7F4EE; }
+@media (max-width: 768px) {
+    .konec-foto { height: 70vh; min-height: 420px; }
+    .konec-foto::before { position: absolute; will-change: auto; }
+    .konec-foto a { font-size: 36px; }
+    .konec-dal { padding: 36px 20px; }
+}
