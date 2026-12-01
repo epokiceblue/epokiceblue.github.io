@@ -33,7 +33,7 @@
     <meta property="og:image:height" content="628">
     <link rel="stylesheet" href="cenik.css?v=25">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500;1,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="recenze.css?v=10">
+    <link rel="stylesheet" href="recenze.css?v=11">
     <link rel="stylesheet" href="blog-karty.css?v=2">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -186,7 +186,7 @@
     <div class="cs-in">
       <div class="cs-foto">
         <img class="cs-hl" src="./fotky_produktove/m/branding-foceni-modni-znacky-studio.jpg" alt="Brandové focení módní značky ve studiu, žena v bílém saku u stojanu s oblečením" loading="lazy" />
-        <video class="cs-mala cs-video" muted loop playsinline preload="none" poster="./fotky_produktove/branding-video-barevna-typologie-a-styl-nahled.jpg" width="720" height="1280" role="img" aria-label="Krátké video z brandového focení: žena v bílém saku se opírá o zeď mezi barevnými látkami"><source src="./fotky_produktove/branding-video-barevna-typologie-a-styl.mp4" type="video/mp4"></video>
+        <video class="cs-mala cs-video" autoplay muted loop playsinline preload="metadata" poster="./fotky_produktove/branding-video-barevna-typologie-a-styl-nahled.jpg" width="720" height="1280" role="img" aria-label="Krátké video z brandového focení: žena v bílém saku se opírá o zeď mezi barevnými látkami"><source src="./fotky_produktove/branding-video-barevna-typologie-a-styl.mp4" type="video/mp4"></video>
       </div>
       <div class="cs-text">
         <div class="cs-balicky">
@@ -218,10 +218,11 @@
   /* video u značek: hraje jen když je vidět */
   (function () {
     var v = document.querySelector('.cs-video');
-    if (!v || !('IntersectionObserver' in window)) return;
-    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!v) return;
+    if (!('IntersectionObserver' in window)) { v.setAttribute('controls', ''); return; }
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.setAttribute('controls', ''); return; }
     new IntersectionObserver(function (z) {
-      if (z[0].isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      if (z[0].isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () { v.setAttribute('controls', ''); }); }
       else v.pause();
     }, { threshold: 0.3 }).observe(v);
   })();
