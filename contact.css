@@ -957,3 +957,8 @@ html, body, .custom-shape-divider-top-1724510018 { background-color: #ECE6DB; }
     .k-omne-in .k-neznate { text-align: center; margin-bottom: 16px; }
     .informacie { padding: 36px 0 6px; }
 }
+/* 2026-12-02: FAQ kategorie malým písmem, odkazy ve FAQ tučně bez podtržení */
+.tab-link { text-transform: lowercase; }
+.faq-answer a { color: inherit; font-weight: 700; text-decoration: none; }
+.faq-answer a:hover { opacity: 0.7; }
+.faq-answer strong { font-weight: 700; }

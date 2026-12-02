@@ -1320,3 +1320,12 @@ html.menu-open {
 
 /* rozměry obrázků v HTML (proti poskakování), výšku dál řídí CSS */
 :where(img[width][height]) { height: auto; }
+/* 2026-12-02: drobnosti – nadpis „Co vlastně dělám“ tmavě šedý, menší béžový nápis na fotce, FAQ kategorie malým písmem, odkazy ve FAQ tučně bez podtržení */
+.kokot_2 .codelam_text h, .kokot_2 .codelam_text p { color: #222222; }
+.parallax .overlay-text { font-size: 60px; }
+.parallax .overlay-text a { color: #DDD3C4; }
+@media (max-width: 768px) { .parallax .overlay-text { font-size: 26px; } }
+.tab-link { text-transform: lowercase; }
+.faq-answer a { color: inherit; font-weight: 700; text-decoration: none; }
+.faq-answer a:hover { opacity: 0.7; }
+.faq-answer strong { font-weight: 700; }
