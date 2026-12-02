@@ -1329,3 +1329,6 @@ html.menu-open {
 .faq-answer a { color: inherit; font-weight: 700; text-decoration: none; }
 .faq-answer a:hover { opacity: 0.7; }
 .faq-answer strong { font-weight: 700; }
+.kokot_2 .codelam_text h { font-family: 'Poppins', sans-serif; font-weight: 700; text-transform: lowercase; font-size: 30px; }
+@media (max-width: 768px) { .kokot_2 .codelam_text h { font-size: 26px; } }
+.faq-item, .faq-item h3 { letter-spacing: 0; }
