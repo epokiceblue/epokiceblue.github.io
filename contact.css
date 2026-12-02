@@ -963,3 +963,5 @@ html, body, .custom-shape-divider-top-1724510018 { background-color: #ECE6DB; }
 .faq-answer a:hover { opacity: 0.7; }
 .faq-answer strong { font-weight: 700; }
 .faq-item, .faq-item h3 { letter-spacing: 0; }
+/* 2026-12-02: FAQ box na zelené v kostní béžové místo téměř bílé */
+.faq-container { background-color: #ECE6DB; }
